@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<estoque>
+  <produto codigo="P001">
+    <nome>Mouse Sem Fio</nome>
+    <descricao>Mouse óptico sem fio, 1600 DPI, conexão USB</descricao>
+    <preco>79.90</preco>
+    <quantidade>25</quantidade>
+  </produto>
+
+  <produto codigo="P002">
+    <nome>Teclado Mecânico</nome>
+    <descricao>Teclado mecânico com iluminação RGB, switches azuis</descricao>
+    <preco>299.90</preco>
+    <quantidade>10</quantidade>
+  </produto>
+
+  <produto codigo="P003">
+    <nome>Monitor LED 24"</nome>
+    <descricao>Monitor Full HD 1920x1080, taxa de atualização 75Hz</descricao>
+    <preco>849.90</preco>
+    <quantidade>8</quantidade>
+  </produto>
+
+  <produto codigo="P004">
+    <nome>Headset Gamer</nome>
+    <descricao>Headset estéreo com microfone ajustável e iluminação LED</descricao>
+    <preco>199.90</preco>
+    <quantidade>15</quantidade>
+  </produto>
+
+  <produto codigo="P005">
+    <nome>HD Externo 1TB</nome>
+    <descricao>HD externo portátil USB 3.0, compatível com Windows e Mac</descricao>
+    <preco>379.90</preco>
+    <quantidade>12</quantidade>
+  </produto>
+</estoque>

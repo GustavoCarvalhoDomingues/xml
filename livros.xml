@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+  <livro id="L1">
+    <titulo>Dom Casmurro</titulo>
+    <autor>Machado de Assis</autor>
+    <ano>1899</ano>
+    <genero>Romance</genero>
+    <isbn>9788520934939</isbn>
+    <imagem>imagem\5801fd_4de6ed5dc5ea458094e4268b05378b79~mv2.avif</imagem>
+  </livro>
+
+  <livro id="L2">
+    <titulo>Grande Sertão: Veredas</titulo>
+    <autor>João Guimarães Rosa</autor>
+    <ano>1956</ano>
+    <genero>Romance</genero>
+    <isbn>9788572320078</isbn>
+    <imagem>imagens/grande_sertao.jpg</imagem>
+  </livro>
+
+  <livro id="L3">
+    <titulo>1984</titulo>
+    <autor>George Orwell</autor>
+    <ano>1949</ano>
+    <genero>Distopia</genero>
+    <isbn>9780451524935</isbn>
+    <imagem>imagens/1984.jpg</imagem>
+  </livro>
+
+  <livro id="L4">
+    <titulo>O Pequeno Príncipe</titulo>
+    <autor>Antoine de Saint-Exupéry</autor>
+    <ano>1943</ano>
+    <genero>Infantil / Fábula</genero>
+    <isbn>9780156012195</isbn>
+    <imagem>imagens/pequeno_principe.jpg</imagem>
+  </livro>
+
+  <livro id="L5">
+    <titulo>O Hobbit</titulo>
+    <autor>J.R.R. Tolkien</autor>
+    <ano>1937</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780345339683</isbn>
+    <imagem>imagens/o_hobbit.jpg</imagem>
+  </livro>
+
+  <livro id="L6">
+    <titulo>O Senhor dos Anéis: A Sociedade do Anel</titulo>
+    <autor>J.R.R. Tolkien</autor>
+    <ano>1954</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780544003415</isbn>
+    <imagem>imagens/sociedade_anel.jpg</imagem>
+  </livro>
+
+  <livro id="L7">
+    <titulo>Harry Potter e a Pedra Filosofal</titulo>
+    <autor>J.K. Rowling</autor>
+    <ano>1997</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780747532699</isbn>
+    <imagem>imagens/harry_potter1.jpg</imagem>
+  </livro>
+
+  <livro id="L8">
+    <titulo>Harry Potter e a Câmara Secreta</titulo>
+    <autor>J.K. Rowling</autor>
+    <ano>1998</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780747538493</isbn>
+    <imagem>imagens/harry_potter2.jpg</imagem>
+  </livro>
+
+  <livro id="L9">
+    <titulo>O Código Da Vinci</titulo>
+    <autor>Dan Brown</autor>
+    <ano>2003</ano>
+    <genero>Suspense</genero>
+    <isbn>9780385504201</isbn>
+    <imagem>imagens/codigo_da_vinci.jpg</imagem>
+  </livro>
+
+  <livro id="L10">
+    <titulo>Inferno</titulo>
+    <autor>Dan Brown</autor>
+    <ano>2013</ano>
+    <genero>Suspense</genero>
+    <isbn>9780385537858</isbn>
+    <imagem>imagens/inferno.jpg</imagem>
+  </livro>
+
+  <livro id="L11">
+    <titulo>A Menina que Roubava Livros</titulo>
+    <autor>Markus Zusak</autor>
+    <ano>2005</ano>
+    <genero>Drama</genero>
+    <isbn>9780375842207</isbn>
+    <imagem>imagens/menina_roubava_livros.jpg</imagem>
+  </livro>
+
+  <livro id="L12">
+    <titulo>O Alquimista</titulo>
+    <autor>Paulo Coelho</autor>
+    <ano>1988</ano>
+    <genero>Ficção / Autoajuda</genero>
+    <isbn>9780061122415</isbn>
+    <imagem>imagens/o_alquimista.jpg</imagem>
+  </livro>
+
+  <livro id="L13">
+    <titulo>Orgulho e Preconceito</titulo>
+    <autor>Jane Austen</autor>
+    <ano>1813</ano>
+    <genero>Romance</genero>
+    <isbn>9781503290563</isbn>
+    <imagem>imagens/orgulho_preconceito.jpg</imagem>
+  </livro>
+
+  <livro id="L14">
+    <titulo>Drácula</titulo>
+    <autor>Bram Stoker</autor>
+    <ano>1897</ano>
+    <genero>Terror</genero>
+    <isbn>9780486411095</isbn>
+    <imagem>imagens/dracula.jpg</imagem>
+  </livro>
+
+  <livro id="L15">
+    <titulo>Frankenstein</titulo>
+    <autor>Mary Shelley</autor>
+    <ano>1818</ano>
+    <genero>Terror</genero>
+    <isbn>9780486282114</isbn>
+    <imagem>imagens/frankenstein.jpg</imagem>
+  </livro>
+
+  <livro id="L16">
+    <titulo>It: A Coisa</titulo>
+    <autor>Stephen King</autor>
+    <ano>1986</ano>
+    <genero>Terror</genero>
+    <isbn>9781501142970</isbn>
+    <imagem>imagens/it_a_coisa.jpg</imagem>
+  </livro>
+
+  <livro id="L17">
+    <titulo>O Iluminado</titulo>
+    <autor>Stephen King</autor>
+    <ano>1977</ano>
+    <genero>Terror</genero>
+    <isbn>9780307743657</isbn>
+    <imagem>imagens/o_iluminado.jpg</imagem>
+  </livro>
+
+  <livro id="L18">
+    <titulo>O Nome do Vento</titulo>
+    <autor>Patrick Rothfuss</autor>
+    <ano>2007</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780756404741</isbn>
+    <imagem>imagens/nome_do_vento.jpg</imagem>
+  </livro>
+
+  <livro id="L19">
+    <titulo>O Temor do Sábio</titulo>
+    <autor>Patrick Rothfuss</autor>
+    <ano>2011</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780756404734</isbn>
+    <imagem>imagens/temor_do_sabio.jpg</imagem>
+  </livro>
+
+  <livro id="L20">
+    <titulo>As Crônicas de Nárnia</titulo>
+    <autor>C.S. Lewis</autor>
+    <ano>1950</ano>
+    <genero>Fantasia</genero>
+    <isbn>9780066238500</isbn>
+    <imagem>imagens/cronicas_narnia.jpg</imagem>
+  </livro>
+</catalogo>
